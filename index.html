@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel & Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <nav class="navbar">
+    <div class="logo">🍽️ Spicy Hub</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#rooms">Rooms</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+  <h1>Welcome to Spicy Hub</h1>
+  <p>Luxury Stay & Delicious Food</p>
+  <button>Book Now</button>
+</section>
+
+<!-- About -->
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p>Spicy Hub offers premium rooms and world-class restaurant services with comfort and elegance.</p>
+</section>
+
+<!-- Menu -->
+<section id="menu" class="section gray">
+  <h2>Our Menu</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Pizza</h3>
+      <p>₹299</p>
+    </div>
+    <div class="card">
+      <h3>Biryani</h3>
+      <p>₹249</p>
+    </div>
+    <div class="card">
+      <h3>Burger</h3>
+      <p>₹199</p>
+    </div>
+  </div>
+</section>
+
+<!-- Rooms -->
+<section id="rooms" class="section">
+  <h2>Rooms</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Deluxe Room</h3>
+      <p>₹3000 / Night</p>
+    </div>
+    <div class="card">
+      <h3>Suite Room</h3>
+      <p>₹5000 / Night</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section gray">
+  <h2>Contact Us</h2>
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Spicy Hub. All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
